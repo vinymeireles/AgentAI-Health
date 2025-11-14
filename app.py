@@ -31,7 +31,7 @@ DB_PATH = "users_health.db"
 OUTPUT_DIR = os.path.join(os.getcwd(), "saude")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-st.set_page_config(page_title="AgentAI Health", page_icon="🤖", layout="wide")
+st.set_page_config(page_title="AgentAI Health", page_icon="🏋️", layout="wide")
 
 # Style: CSS para esconder o menu hamburger (☰) e o footer
 if os.path.exists('style.css'):
