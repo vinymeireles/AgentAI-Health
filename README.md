@@ -1,4 +1,4 @@
-# 🤖 AgentAI Health — Agentes de IA para Saúde e Bem-Estar
+# 🤖 AgentAI Health — Agentes de IA para Saúde e Bem-Estar (Version DEMO)
 
 > **Solução baseada em IA Multiagente** para automatizar a criação de planos personalizados de **treino e nutrição**, oferecendo acompanhamento inteligente e motivacional para quem busca **melhorar saúde, forma física e hábitos**.
 
@@ -108,6 +108,6 @@ Ao integrar **treino físico**, **nutrição personalizada** e **motivação con
 ---
 
 📍 **Autor:** [Paulo Vinicius Meireles]  
-🔗 Solução comercial disponível em:https://www.vimeup.com
+🔗 Solução comercial disponível em: https://www.vimeup.com
 
 
